@@ -127,3 +127,224 @@ const plants = [
   {"name": "قمح", "emoji": "🌾", "wiki": "Wheat", "cat": "المحاصيل", "season": "الشتاء", "time": "4–6 أشهر", "cycle": "حصاد واحد للموسم", "sun": "شمس مباشرة", "water": "حسب مرحلة النمو والأمطار", "desc": "محصول شتوي، ويعتمد موعد الحصاد على الصنف وموعد الزراعة والظروف المحلية."},
   {"name": "ذرة", "emoji": "🌽", "wiki": "Maize", "cat": "المحاصيل", "season": "الربيع والصيف", "time": "3–4 أشهر", "cycle": "حصاد واحد لكل دورة", "sun": "شمس مباشرة", "water": "منتظم خاصة وقت التزهير", "desc": "تحتاج إلى مساحة مناسبة وتلقيح جيد، وتختلف مدة النضج حسب الغرض والصنف."},
   {"name": "أرز", "emoji": "🌾", "wiki": "Rice", "cat": "المحاصيل", "season": "الصيف حسب المنطقة", "time": "4–6 أشهر"
+  {"name": "فول بلدي", "emoji": "🫘", "wiki": "Vicia_faba", "cat": "البقوليات", "season": "الخريف والشتاء", "time": "4–5 أشهر", "cycle": "حصاد واحد", "sun": "شمس مباشرة", "water": "منتظم", "desc": "محصول شتوي، وتختلف مدة نموه حسب الصنف وموعد الزراعة."},
+  {"name": "عدس", "emoji": "🫘", "wiki": "Lentil", "cat": "البقوليات", "season": "الشتاء", "time": "3–4 أشهر", "cycle": "حصاد واحد", "sun": "شمس مباشرة", "water": "قليل إلى متوسط حسب التربة", "desc": "يفضل الجو المعتدل والتربة جيدة الصرف، ويُحصد عند نضج القرون."},
+  {"name": "حمص", "emoji": "🫘", "wiki": "Chickpea", "cat": "البقوليات", "season": "الشتاء المعتدل", "time": "3–5 أشهر", "cycle": "حصاد واحد", "sun": "شمس مباشرة", "water": "معتدل", "desc": "من البقوليات التي تتحمل الجفاف نسبيًا، مع أهمية عدم ركود الماء حول الجذور."},
+  {"name": "فاصوليا", "emoji": "🫘", "wiki": "Green_bean", "cat": "البقوليات", "season": "الربيع أو الخريف حسب الصنف", "time": "50–70 يومًا للقرون الخضراء", "cycle": "متكرر في الأصناف المتسلقة", "sun": "شمس جيدة", "water": "منتظم", "desc": "توجد أصناف قصيرة ومتسلقة، وقد تحتاج المتسلقة إلى دعامات."},
+  {"name": "بازلاء", "emoji": "🫛", "wiki": "Pea", "cat": "البقوليات", "season": "الخريف والشتاء", "time": "60–90 يومًا", "cycle": "عدة جمعات", "sun": "شمس لطيفة", "water": "منتظم", "desc": "محصول يميل إلى الجو المعتدل والبارد، وتُجمع القرون حسب درجة النضج المطلوبة."},
+  {"name": "ورد جوري", "emoji": "🌹", "wiki": "Rose", "cat": "الزهور", "season": "حسب الصنف والمناخ", "time": "قد يزهر بعد التأسيس", "cycle": "دفعات متكررة حسب الصنف", "sun": "شمس 5–6 ساعات أو أكثر", "water": "منتظم مع صرف جيد", "desc": "يحتاج إلى تقليم مناسب وتهوية جيدة، وتختلف مواعيد الإزهار حسب الصنف."},
+  {"name": "عباد الشمس", "emoji": "🌻", "wiki": "Common_sunflower", "cat": "الزهور", "season": "الربيع والصيف", "time": "70–100 يوم", "cycle": "زهرة رئيسية وقد تتفرع بعض الأصناف", "sun": "شمس مباشرة", "water": "منتظم أثناء النمو", "desc": "نبات محب للشمس، وتختلف أحجامه ومدة نموه حسب الصنف."},
+  {"name": "ياسمين", "emoji": "🌼", "wiki": "Jasmine", "cat": "الزهور", "season": "حسب النوع والمناخ", "time": "يختلف حسب النوع", "cycle": "مواسم أو دفعات حسب النوع", "sun": "شمس أو نصف ظل", "water": "منتظم باعتدال", "desc": "توجد أنواع كثيرة من الياسمين تختلف في الرائحة وموعد الإزهار وطريقة النمو."},
+  {"name": "زيتون", "emoji": "🫒", "wiki": "Olive", "cat": "الأشجار", "season": "فترة السكون المناسبة", "time": "3–5 سنوات للشجرة المطعمة تقريبًا", "cycle": "موسمي سنويًا", "sun": "شمس مباشرة", "water": "معتدل مع صرف جيد", "desc": "شجرة متحملة نسبيًا، ويؤثر الصنف والتقليم والظروف في كمية المحصول."},
+  {"name": "جوافة", "emoji": "🍐", "wiki": "Guava", "cat": "الأشجار", "season": "الربيع أو الخريف", "time": "2–4 سنوات تقريبًا", "cycle": "موسمي وقد تتكرر الدفعات", "sun": "شمس مباشرة", "water": "منتظم", "desc": "شجرة فاكهة تناسب الأجواء الدافئة، وتحتاج إلى تقليم وتنظيم حمل الثمار."},
+  {"name": "نخيل بلح", "emoji": "🌴", "wiki": "Date_palm", "cat": "الأشجار", "season": "حسب طريقة الإكثار والمنطقة", "time": "4–8 سنوات حسب الصنف وطريقة الإكثار", "cycle": "موسمي سنويًا", "sun": "شمس مباشرة وحرارة", "water": "منتظم مع صرف جيد", "desc": "تختلف بداية الإثمار كثيرًا بين الفسائل والنخيل الناتج من البذور."}
+];
+
+const imageCache = new Map();
+const pendingRequests = new Map();
+
+// جلب الصورة الأساسية الرسمية لمقال النبات من Wikipedia API
+async function getPlantImage(plant) {
+  if (imageCache.has(plant.name)) return imageCache.get(plant.name);
+  if (pendingRequests.has(plant.name)) return pendingRequests.get(plant.name);
+
+  const req = (async () => {
+    try {
+      const apiUrl = `https://en.wikipedia.org/w/api.php?action=query&titles=${encodeURIComponent(plant.wiki)}&prop=pageimages&format=json&pithumbsize=640&origin=*`;
+      const res = await fetch(apiUrl);
+      if (!res.ok) throw new Error('API error');
+      const data = await res.json();
+      const pages = data.query?.pages ? Object.values(data.query.pages) : [];
+      const thumb = pages[0]?.thumbnail?.source || null;
+      imageCache.set(plant.name, thumb);
+      return thumb;
+    } catch (e) {
+      imageCache.set(plant.name, null);
+      return null;
+    } finally {
+      pendingRequests.delete(plant.name);
+    }
+  })();
+
+  pendingRequests.set(plant.name, req);
+  return req;
+}
+
+function loadPlantImage(img, fallbackEl, plant) {
+  getPlantImage(plant).then(url => {
+    if (!img.isConnected || !url) return;
+    img.onload = () => {
+      img.classList.add('loaded');
+      if (fallbackEl) fallbackEl.style.display = 'none';
+    };
+    img.onerror = () => {
+      img.style.display = 'none';
+    };
+    img.src = url;
+  });
+}
+
+// تحميل الصور تدريجيًا عند ظهور الكارت على الشاشة لتفادي الحظر وتسريع الصفحة
+const observer = new IntersectionObserver((entries, obs) => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    const wrap = entry.target;
+    obs.unobserve(wrap);
+    const plant = wrap._plantData;
+    const img = wrap.querySelector('img');
+    const fb = wrap.querySelector('.plantimg-fallback');
+    if (plant && img) loadPlantImage(img, fb, plant);
+  });
+}, { rootMargin: '150px' });
+
+const grid = document.getElementById('plantGrid'), input = document.getElementById('searchInput');
+let activeCategory = 'الكل', query = '';
+
+function norm(value) {
+  return String(value || '')
+    .toLocaleLowerCase('ar')
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/[أإآٱ]/g, 'ا')
+    .replace(/ى/g, 'ي')
+    .replace(/ة/g, 'ه')
+    .replace(/[ًٌٍَُِّْـ]/g, '')
+    .trim();
+}
+
+function render() {
+  const q = norm(query);
+  const list = plants.filter(p =>
+    (activeCategory === 'الكل' ||
+      (activeCategory === 'الزهور والأشجار' ? ['الزهور', 'الأشجار'].includes(p.cat) : p.cat === activeCategory)) &&
+    (!q || norm([p.name, p.cat, p.desc, p.season].join(' ')).includes(q))
+  );
+
+  grid.innerHTML = '';
+  list.forEach(p => {
+    const card = document.createElement('article');
+    card.className = 'plantcard';
+
+    const imgWrap = document.createElement('div');
+    imgWrap.className = 'img-wrap';
+    imgWrap._plantData = p;
+
+    const fb = document.createElement('div');
+    fb.className = 'plantimg-fallback';
+    fb.innerHTML = `<span class="fb-emoji">${p.emoji || '🌱'}</span><span>${p.name}</span>`;
+
+    const img = document.createElement('img');
+    img.className = 'plantimg';
+    img.alt = 'صورة ' + p.name;
+
+    imgWrap.append(fb, img);
+
+    const body = document.createElement('div');
+    body.className = 'plantbody';
+
+    const top = document.createElement('div');
+    top.className = 'planttop';
+
+    const name = document.createElement('h3');
+    name.className = 'plantname';
+    name.textContent = p.name;
+
+    const tag = document.createElement('span');
+    tag.className = 'pill';
+    tag.textContent = p.cat;
+    top.append(name, tag);
+
+    const season = document.createElement('p');
+    season.className = 'meta';
+    season.textContent = '🗓️ ' + p.season;
+
+    const time = document.createElement('p');
+    time.className = 'meta';
+    time.textContent = '⏳ ' + p.time;
+
+    const btnWrap = document.createElement('div');
+    btnWrap.className = 'more';
+    const btn = document.createElement('button');
+    btn.textContent = 'اعرف أكثر';
+    btn.addEventListener('click', () => openDetails(p));
+    btnWrap.append(btn);
+
+    body.append(top, season, time, btnWrap);
+    card.append(imgWrap, body);
+    grid.append(card);
+
+    observer.observe(imgWrap);
+  });
+
+  document.getElementById('emptyState').style.display = list.length ? 'none' : 'block';
+  grid.style.display = list.length ? 'grid' : 'none';
+  document.getElementById('listTitle').textContent = q ? 'نتائج البحث' : activeCategory === 'الكل' ? 'اكتشف النباتات' : activeCategory;
+}
+
+function openDetails(p) {
+  const detailImg = document.getElementById('detailImage');
+  const detailFallback = document.getElementById('detailFallback');
+  document.getElementById('detailEmoji').textContent = p.emoji || '🌱';
+  document.getElementById('detailFallbackText').textContent = p.name;
+
+  detailFallback.style.display = 'flex';
+  detailImg.style.display = 'none';
+  detailImg.alt = 'صورة ' + p.name;
+
+  getPlantImage(p).then(url => {
+    if (!url) return;
+    detailImg.onload = () => {
+      detailFallback.style.display = 'none';
+      detailImg.style.display = 'block';
+    };
+    detailImg.onerror = () => {
+      detailImg.style.display = 'none';
+      detailFallback.style.display = 'flex';
+    };
+    detailImg.src = url;
+  });
+
+  document.getElementById('detailName').textContent = p.name;
+  document.getElementById('detailCategory').textContent = p.cat;
+  document.getElementById('detailDescription').textContent = p.desc;
+  document.getElementById('detailSeason').textContent = p.season;
+  document.getElementById('detailTime').textContent = p.time;
+  document.getElementById('detailCycle').textContent = p.cycle;
+  document.getElementById('detailSun').textContent = p.sun;
+  document.getElementById('detailWater').textContent = p.water;
+  document.getElementById('modal').classList.add('show');
+}
+
+function searchNow() {
+  query = input.value;
+  render();
+}
+
+input.addEventListener('input', searchNow);
+input.addEventListener('keydown', e => { if (e.key === 'Enter') searchNow(); });
+document.getElementById('searchButton').addEventListener('click', searchNow);
+document.getElementById('categories').addEventListener('click', e => {
+  const b = e.target.closest('[data-category]');
+  if (!b) return;
+  activeCategory = b.dataset.category;
+  document.querySelectorAll('.catbtn').forEach(x => x.classList.toggle('active', x === b));
+  render();
+});
+document.getElementById('resetButton').addEventListener('click', () => {
+  activeCategory = 'الكل';
+  query = '';
+  input.value = '';
+  document.querySelectorAll('.catbtn').forEach(x => x.classList.toggle('active', x.dataset.category === 'الكل'));
+  render();
+});
+
+function closeModal() {
+  document.getElementById('modal').classList.remove('show');
+}
+document.getElementById('closeModal').addEventListener('click', closeModal);
+document.getElementById('modal').addEventListener('click', e => { if (e.target.id === 'modal') closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+render();
+</script>
+</body></html>
