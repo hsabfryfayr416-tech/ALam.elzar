@@ -2,10 +2,9 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="عالم الزرع | موسوعة النباتات والزراعة المنزلية: اكتشف مواعيد الزراعة، مدة الحصاد، احتياجات الشمس والري للخضروات، الفواكه، الأعشاب، المحاصيل، البقوليات، والأشجار خطوة بخطوة.">
-  <meta name="keywords" content="عالم الزرع, موسوعة النباتات, الزراعة المنزلية, مواعيد الزراعة, زراعة الخضروات, زراعة الفواكه, زراعة الأعشاب, المحاصيل, البقوليات, نباتات الزينة, ري النباتات">
-
 <meta name="theme-color" content="#315b42">
+<meta name="description" content="عالم الزرع | موسوعة النباتات والزراعة المنزلية: اكتشف مواعيد الزراعة، مدة الحصاد، احتياجات الشمس والري للخضروات، الفواكه، الأعشاب، المحاصيل، البقوليات، والأشجار خطوة بخطوة.">
+<meta name="keywords" content="عالم الزرع, موسوعة النباتات, الزراعة المنزلية, مواعيد الزراعة, زراعة الخضروات, زراعة الفواكه, زراعة الأعشاب, المحاصيل, البقوليات, نباتات الزينة, ري النباتات">
 <title>عالم الزرع | موسوعة النباتات</title>
 <style>
 :root{--forest:#315b42;--forest2:#244833;--sage:#eaf0e7;--cream:#f8f8f2;--ink:#26352b;--muted:#778278;--line:#e5e9df;--white:#fff;--sand:#d8c7a0}
@@ -126,8 +125,8 @@ const plants = [
   {"name": "شبت", "emoji": "🌿", "wiki": "Dill", "cat": "الأعشاب", "season": "الخريف والشتاء المعتدل", "time": "40–60 يومًا", "cycle": "أوراق ثم بذور", "sun": "شمس جيدة", "water": "منتظم", "desc": "تُستخدم أوراقه طازجة ويمكن ترك بعض النباتات لتكوين البذور."},
   {"name": "قمح", "emoji": "🌾", "wiki": "Wheat", "cat": "المحاصيل", "season": "الشتاء", "time": "4–6 أشهر", "cycle": "حصاد واحد للموسم", "sun": "شمس مباشرة", "water": "حسب مرحلة النمو والأمطار", "desc": "محصول شتوي، ويعتمد موعد الحصاد على الصنف وموعد الزراعة والظروف المحلية."},
   {"name": "ذرة", "emoji": "🌽", "wiki": "Maize", "cat": "المحاصيل", "season": "الربيع والصيف", "time": "3–4 أشهر", "cycle": "حصاد واحد لكل دورة", "sun": "شمس مباشرة", "water": "منتظم خاصة وقت التزهير", "desc": "تحتاج إلى مساحة مناسبة وتلقيح جيد، وتختلف مدة النضج حسب الغرض والصنف."},
-  {"name": "أرز", "emoji": "🌾", "wiki": "Rice", "cat": "المحاصيل", "season": "الصيف حسب المنطقة", "time": "4–6 أشهر", "cycle": "حصاد واحد", "sun": "شمس مباشرة", "water": "احتياجات مائية مرتفعة حسب نظام الزراعة", "desc": "تختلف طرق زراعته وإدارة المياه حسب المنطقة والنظام الزراعي."},
-  {"name": "سمسم", "emoji": "🌱", "wiki": "Sesame", "cat": "المحاصيل", "season": "الربيع والصيف", "time": "3–4 أشهر", "cycle": "حصاد واحد", "sun": "شمس مباشرة", "water": "معتدل مع تجنب التغريق", "desc": "محصول صيفي يتحمل الجفاف نسبيًا بعد التأسيس، ويحتاج إلى صرف جيد."},
+  {"name": "أرز", "emoji": "🌾", "wiki": "Rice", "cat": "المحاصيل", "season": "الصيف حسب المنطقة", "time": "4–6 أشهر", "cy
+      {"name": "سمسم", "emoji": "🌱", "wiki": "Sesame", "cat": "المحاصيل", "season": "الربيع والصيف", "time": "3–4 أشهر", "cycle": "حصاد واحد", "sun": "شمس مباشرة", "water": "معتدل مع تجنب التغريق", "desc": "محصول صيفي يتحمل الجفاف نسبيًا بعد التأسيس، ويحتاج إلى صرف جيد."},
   {"name": "فول بلدي", "emoji": "🫘", "wiki": "Vicia_faba", "cat": "البقوليات", "season": "الخريف والشتاء", "time": "4–5 أشهر", "cycle": "حصاد واحد", "sun": "شمس مباشرة", "water": "منتظم", "desc": "محصول شتوي، وتختلف مدة نموه حسب الصنف وموعد الزراعة."},
   {"name": "عدس", "emoji": "🫘", "wiki": "Lentil", "cat": "البقوليات", "season": "الشتاء", "time": "3–4 أشهر", "cycle": "حصاد واحد", "sun": "شمس مباشرة", "water": "قليل إلى متوسط حسب التربة", "desc": "يفضل الجو المعتدل والتربة جيدة الصرف، ويُحصد عند نضج القرون."},
   {"name": "حمص", "emoji": "🫘", "wiki": "Chickpea", "cat": "البقوليات", "season": "الشتاء المعتدل", "time": "3–5 أشهر", "cycle": "حصاد واحد", "sun": "شمس مباشرة", "water": "معتدل", "desc": "من البقوليات التي تتحمل الجفاف نسبيًا، مع أهمية عدم ركود الماء حول الجذور."},
@@ -144,7 +143,6 @@ const plants = [
 const imageCache = new Map();
 const pendingRequests = new Map();
 
-// جلب الصورة الأساسية الرسمية لمقال النبات من Wikipedia API
 async function getPlantImage(plant) {
   if (imageCache.has(plant.name)) return imageCache.get(plant.name);
   if (pendingRequests.has(plant.name)) return pendingRequests.get(plant.name);
@@ -185,7 +183,6 @@ function loadPlantImage(img, fallbackEl, plant) {
   });
 }
 
-// تحميل الصور تدريجيًا عند ظهور الكارت على الشاشة لتفادي الحظر وتسريع الصفحة
 const observer = new IntersectionObserver((entries, obs) => {
   entries.forEach(entry => {
     if (!entry.isIntersecting) return;
@@ -205,7 +202,7 @@ function norm(value) {
   return String(value || '')
     .toLocaleLowerCase('ar')
     .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
+    .replace(/[\u0300-\u036f]/g, '')
     .replace(/[أإآٱ]/g, 'ا')
     .replace(/ى/g, 'ي')
     .replace(/ة/g, 'ه')
@@ -348,4 +345,5 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal()
 
 render();
 </script>
-</body></html>
+</body>
+</html>
